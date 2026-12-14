@@ -2,14 +2,14 @@
 	"schemaVersion": 1,
 	"id": "nexis",
 	"version": "${version}",
-	"name": "nexis",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Nexis",
+	"description": "Fabric scaffold for a Hypixel helper mod. No gameplay features yet.",
 	"authors": [
-		"Me!"
+		"PixelledCat"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/PixelledCat/Nexis",
+		"sources": "https://github.com/PixelledCat/Nexis"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/nexis/icon.png",
