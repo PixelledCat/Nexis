@@ -5,11 +5,12 @@ Hypixel helper mod.
 
 ## Status
 
-Early scaffold. The mod loads and logs one startup line. No helper features
-exist yet. The client initializer was incomplete and broke the build, which is
-what this branch fixes.
+Early scaffold. The mod logs one startup line and has no helper features yet.
 
-CI runs on every push and pull request: `.github/workflows/build.yml`.
+CI runs on every push and pull request: `.github/workflows/build.yml`. The
+build stops before compiling: Gradle cannot resolve the Kotlin plugin
+`org.jetbrains.kotlin.jvm:2.4.10` from the Fabric Maven or the Gradle Plugin
+Portal.
 
 ## Build
 
