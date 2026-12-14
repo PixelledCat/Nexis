@@ -43,7 +43,6 @@ Taken from `gradle.properties`:
 | `src/client/java/nexis/nexis/NexisClient.java` | Client initializer |
 | `src/client/kotlin/nexis/nexis/client/NexisDataGenerator.kt` | Datagen entrypoint |
 | `src/main/resources/fabric.mod.json` | Mod metadata |
-| `src/main/resources/nexis.mixins.json` | Mixin config |
 
 ## License
 
